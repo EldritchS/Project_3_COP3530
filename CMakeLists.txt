@@ -1,11 +1,11 @@
 cmake_minimum_required(VERSION 4.2)
-project(tryout)
+project(RouteBench)
 
 set(CMAKE_CXX_STANDARD 14)
 
 include_directories(.)
 
-add_executable(tryout
+add_executable(RouteBench
         AdjacencyList.cpp
         AdjacencyList.h
         Asort.cpp
