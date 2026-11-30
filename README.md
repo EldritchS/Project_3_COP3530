@@ -66,7 +66,7 @@ If the start and end vertices are valid, will show the results of trying to find
 Displays a history of comparisons made and their results. This does not retain data from the Benchmarks created using option 5.
 
 ### Option 5: Benchmarking
-Asks for another input of how many random pairs to test. It then runs through that many comparisons and returns the average number of nodes searched and the average amount of time to complete each search. Will not show up on the history.
+Asks for another input of how many random pairs to test. It then runs through that many comparisons and returns the average number of nodes searched and the average amount of time to complete each search. Will not show up on the history, as each query and data about it will instead be written to another file named `results.csv`.
 
 ### Option 6: Exit
 Allows the main function to resolve, terminating the program.
