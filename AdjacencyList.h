@@ -22,7 +22,7 @@ struct Result {
     std::vector<long long> path;
 };
 
-Class AdjacencyList {
+class AdjacencyList {
 private:
     std::unordered_map<long long, std::vector<Edge>> AdjList; //vertex -> roads out of it
     std::unordered_map<long long, std::pair<double, double>> Coords;   // vertex -> (latitude, longitude)
