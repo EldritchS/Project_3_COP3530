@@ -24,7 +24,7 @@ struct Result {
 
 Class AdjacencyList {
 private:
-    std::unordered_map<long long, std::vector<Edge>> Adjlist; //vertex -> roads out of it
+    std::unordered_map<long long, std::vector<Edge>> AdjList; //vertex -> roads out of it
     std::unordered_map<long long, std::pair<double, double>> Coords;   // vertex -> (latitude, longitude)
     std::vector<long long> vertices;                              // list of all vertex IDs
     std::vector<std::string> history;                                  // past comparisons
