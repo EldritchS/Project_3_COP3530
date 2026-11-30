@@ -5,7 +5,7 @@ A C++ program that compares **A* search** vs. **Dijkstra's algorithm**, demonstr
 
 ## Prerequisites
 * **CMake** (version 3.10 or higher)
-* A **C++ compiler** supporting C++17 (e.g., GCC, Clang, or MSVC)
+* A **C++ compiler** supporting C++14 (e.g., GCC, Clang, or MSVC)
 
 ## Simplest Method Using CLion
 
@@ -44,13 +44,13 @@ cmake --build .
 Run the compiled executable from the `build` directory:
 * **Linux / macOS:**
   ```bash
-  ./Routebench
+  ./RouteBench
   ```
 * **Windows (PowerShell / Command Prompt):**
   ```powershell
-  .\Routebench.exe
+  .\RouteBench.exe
   ```
-  *(Note: If built using Visual Studio/MSVC, the executable may be located at `.\Debug\Routebench.exe` or `.\Release\Routebench.exe`.)*
+  *(Note: If built using Visual Studio/MSVC, the executable may be located at `.\Debug\Routebench.exe` or `.\Release\RouteBench.exe`.)*
 
 ### Step 4: Provide the Dataset Path
 When prompted by the program, enter the relative or absolute path to your chosen dataset from the `build` directory (for example, `../data/<dataset_filename>`).
@@ -60,7 +60,7 @@ When prompted by the program, enter the relative or absolute path to your chosen
 Option 3 will not function unless you select both a valid start and ending vertex. Valid starting vertices are listed when the option is chosen, assuming that every vertex follows the rule of being between 1 and the total number of nodes. Custom datasets that do not follow this rule may have issues.
 
 ### Option 3: Running a Comparison
-If the start and end vertices are valid, will show the results of trying to find the shortest path between the two nodes, specifically how many nodes each algorithm needed to search to find their solution, the time each took, and the speedup of A* Search compared to Dijkstra's algorithm. It also stores the search into the history, allowing for it to be looked back using option 4.
+If the start and end vertices are valid, will show the results of trying to find the shortest path between the two nodes, specifically how many nodes each algorithm needed to search to find their solution and the time each took. It also stores the search into the history, allowing for it to be looked back using option 4.
 
 ### Option 4: Displaying the History
 Displays a history of comparisons made and their results. This does not retain data from the Benchmarks created using option 5.
