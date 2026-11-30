@@ -5,20 +5,14 @@
 
 
 using namespace std;
-void Intro(AdjacencyList& list){ 
-cout << "Loading Map Data" << endl << endl;
-Parse(list);
 
-cout << "________________________________________" << endl;
-cout << "Welcome to our distance calculator." << endl;
-cout << "Not a GPS, but good to plan around." << endl;
-cout << "Made to compare A* and Dijkstra's algs." << endl;
-cout << "________________________________________" << endl << endl;
-
+std::string CleanPath(std::string path) {
+    while (!path.empty() && (path.front() == '"' || path.front() == ' ')) path.erase(0, 1);
+    while (!path.empty() && (path.back() == '"' || path.back() == ' ' || path.back() == '\r')) path.pop_back();
+    return path;
 }
-
 void Parse(AdjacencyList& list){
-while (list.VertexCount() == 0) {
+    while (list.VertexCount() == 0) {
         std::string coFile, grFile;
         std::cout << "Enter the path to the coordinates file (.co): ";
         std::getline(std::cin, coFile);
@@ -34,11 +28,20 @@ while (list.VertexCount() == 0) {
     std::cout << "Loaded " << list.VertexCount() << " vertices and " << list.EdgeCount() << " edges." << std::endl;
 }
 
-std::string CleanPath(std::string path) {
-    while (!path.empty() && (path.front() == '"' || path.front() == ' ')) path.erase(0, 1);
-    while (!path.empty() && (path.back() == '"' || path.back() == ' ' || path.back() == '\r')) path.pop_back();
-    return path;
+
+void Intro(AdjacencyList& list){ 
+cout << "Loading Map Data" << endl << endl;
+Parse(list);
+
+cout << "________________________________________" << endl;
+cout << "Welcome to our distance calculator." << endl;
+cout << "Not a GPS, but good to plan around." << endl;
+cout << "Made to compare A* and Dijkstra's algs." << endl;
+cout << "________________________________________" << endl << endl;
+
 }
+
+
 
 int main() {
     AdjacencyList list;
