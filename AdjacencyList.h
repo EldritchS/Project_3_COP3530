@@ -17,7 +17,7 @@ struct Edge {
 struct Result {
     bool found = false;
     double distance = -1;
-    int expanded; // how many vertices the algorithm looked at
+    int expanded = 0; // how many vertices the algorithm looked at
     double ms = 0; // how long it took
     std::vector<long long> path;
 };
