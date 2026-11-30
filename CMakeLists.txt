@@ -1,12 +1,14 @@
-cmake_minimum_required(VERSION 3.16)
-project(RouteBench LANGUAGES CXX)
+cmake_minimum_required(VERSION 4.2)
+project(tryout)
 
-set(CMAKE_CXX_STANDARD 17)
-set(CMAKE_CXX_STANDARD_REQUIRED ON)
+set(CMAKE_CXX_STANDARD 14)
 
-add_executable(RouteBench
-        main.cpp
+include_directories(.)
+
+add_executable(tryout
         AdjacencyList.cpp
-        Dsort.cpp
+        AdjacencyList.h
         Asort.cpp
-)
+        Benchmark.cpp
+        Dsort.cpp
+        main.cpp)
